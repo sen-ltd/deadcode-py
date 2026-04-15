@@ -1,0 +1,21 @@
+# deadcode.toml — first-class allowlist for deadcode-py.
+#
+# Place this at your project root and pass:
+#   deadcode-py --allowlist deadcode.toml src/
+#
+# Each [[allow]] block suppresses one symbol. Add a reason so future-you
+# remembers why it was kept. Run `deadcode-py --allowlist-emit src/` on a
+# legacy codebase to bootstrap this file with everything it currently finds.
+
+[[allow]]
+name = "_legacy_helper"
+file = "src/utils/legacy.py"
+reason = "still used via reflection in plugin loader"
+
+[[allow]]
+name = "UserRequest.format_v2"
+reason = "called by external SDK consumer"
+
+[[allow]]
+name = "_background_worker"
+reason = "scheduled via celery beat, not a direct call site"

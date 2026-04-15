@@ -1,0 +1,9 @@
+# Test fixture allowlist
+[[allow]]
+name = "_build_old_payload"
+reason = "test fixture: pretend it's used by reflection"
+
+[[allow]]
+name = "migrate_schema"
+file = "tests/fixtures/sample_project/unused.py"
+reason = "test fixture: external consumer"
