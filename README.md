@@ -88,3 +88,9 @@ The confidence tiers are a UX concession to this undecidability. Use `high` find
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/dead-code-in-python-is-undecidable-so-i-built-a-detector-that-admits-it-1k8j
+<!-- /sen-publish:links -->
